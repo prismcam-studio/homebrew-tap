@@ -1,8 +1,8 @@
 cask "prismcam-studio" do
   arch arm: "arm64"
 
-  version "1.1.1"
-  sha256 "4015e97f55e412c0f279d0ae856e46c9ec4cd4adbd2c9bb864cec92034a3ff86"
+  version "1.2.0"
+  sha256 "9ca32309379ad3ff2a535b86c1a2426758f59b10f38505cf4b269116e33be8c6"
 
   url "https://github.com/prismcam-studio/prismcam-studio/releases/download/v#{version}/PrismCamStudio-#{version}-#{arch}.dmg"
   name "PrismCam Studio"
